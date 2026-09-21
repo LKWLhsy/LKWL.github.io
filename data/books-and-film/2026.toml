@@ -1,4 +1,16 @@
 title       = "2026"
 description = "记录 2026 年看过的电影与读过的书。"
 type        = "year"
-weight      = 10
+weight      = 2
+
+[[items]]
+    rank           = 1
+    title          = "蜘蛛侠：崭新之日"
+    originalTitle  = "Spider-Man: Brand New Day"
+    year           = 2026
+    director       = "Destin Daniel Cretton"
+    cover          = "img/books-and-film/movies/spider-man-brand-new-day.jpg"
+    url            = "https://www.sonypictures.com/movies/spidermanbrandnewday"
+    personalRating = 8.5
+    note            = "不一样的蜘蛛侠"
+    posterSource    = "https://www.sonypictures.com/sites/default/files/styles/max_860x460/public/title-key-art/spidermanbrandnewday_onesheet_1400x2100.jpg?itok=Nh6VAAh-"

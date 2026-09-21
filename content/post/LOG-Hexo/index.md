@@ -3,7 +3,11 @@ title: 'LOG-Hexo'
 date: 2025-03-16T17:26:51+08:00
 slug: 'log-hexo'
 tags:
-  - 'Log'
+  - Hexo
+  - Snail
+  - Hingle
+categories:
+    - LOG
 image: 'donghu_piers.jpg'
 toc: true
 math: true
