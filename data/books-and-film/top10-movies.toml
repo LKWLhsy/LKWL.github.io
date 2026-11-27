@@ -24,6 +24,8 @@ weight      = 1
     director       = "Alfonso Cuarón"
     duration       = "91 分钟"
     cover          = "https://img.cztv.com/external_res/cnbluecloud/img/20241015/cms_1728967718_1H36pksfKH.png"
+    personalRating = 10.0
+    note           = "太空，一个属于人类的传奇故事。"
     url            = "https://movie.douban.com/subject/3793783/"
     posterSource   = "https://www.cztv.com/newsDetail/700603"
 
@@ -35,6 +37,8 @@ weight      = 1
     director       = "Tony Kaye"
     duration       = "98 分钟"
     cover          = "https://image.tmdb.org/t/p/original/viG8S32PFuA4HVcPZmZ7coSbunA.jpg"
+    personalRating = 10.0
+    note           = "人们仿佛沉溺在现实的海洋，没有救生圈，却又以为自己就是那个丢救生圈的人。"
     url            = "https://movie.douban.com/subject/5322596/"
     posterSource   = "https://www.themoviedb.org/movie/74308-detachment/images/posters?language=zh-CN"
 
@@ -46,6 +50,8 @@ weight      = 1
     director       = "Ron Howard 等"
     episodeCount   = 10
     cover          = "https://artworks.thetvdb.com/banners/seasons/322399-1.jpg"
+    personalRating = 10.0
+    note           = "望向自然深处。"
     url            = "https://movie.douban.com/subject/26782706/"
     posterSource   = "https://thetvdb.com/series/genius-2017/seasons/official/1"
 
@@ -57,6 +63,8 @@ weight      = 1
     director       = "Lana Wachowski 等"
     episodeCount   = 12
     cover          = "https://artworks.thetvdb.com/banners/seasons/268156-2-5.jpg"
+    personalRating = 10.0
+    note           = "目前看过的最fancy剧集。"
     url            = "https://movie.douban.com/subject/26588239/"
     posterSource   = "https://thetvdb.com/series/sense8/seasons/official/2"
 
@@ -68,6 +76,8 @@ weight      = 1
     director       = "Graeme Harper 等"
     episodeCount   = 13
     cover          = "https://image.tmdb.org/t/p/original/nalapF2IdGXtaHkp0bXcKa8i1mj.jpg"
+    personalRating = 10.0
+    note           = "当一个人变得像一个神，那就是他死亡的开始。"
     url            = "https://movie.douban.com/subject/3627919/"
     posterSource   = "https://www.themoviedb.org/tv/57243-doctor-who/season/4/images/posters"
 
@@ -79,6 +89,8 @@ weight      = 1
     director       = "Peter Weir"
     duration       = "128 分钟"
     cover          = "https://www.posterpalace.com/cdn/shop/products/dead-poets-society-us-one-sheet-1989-original-release-posterpalacecom-962776.jpg?v=1671387718"
+    personalRating = 10.0
+    note           = "我害怕当我垂垂老矣却猛然发现自己从未活过。"
     url            = "https://movie.douban.com/subject/1291548/"
     posterSource   = "https://www.posterpalace.com/products/dead-poets-society"
 
@@ -90,6 +102,8 @@ weight      = 1
     director       = "Christopher Nolan"
     duration       = "180 分钟"
     cover          = "https://images.squarespace-cdn.com/content/v1/5c75dfa97d0c9166551f52b1/5f4d84f9-48f3-4b2a-a75a-34736ca26ffb/oppenheimer%2Bposter.jpg"
+    personalRating = 10.0
+    note           = "非常有冲击力。"
     url            = "https://movie.douban.com/subject/35593344/"
     posterSource   = "https://www.paramountabilene.com/event-calendar/2024-special-event-film/oppenheimer"
 
@@ -101,6 +115,8 @@ weight      = 1
     director       = "Giuseppe Tornatore"
     duration       = "165 分钟"
     cover          = "https://image11.m1905.cn/uploadfile/2019/ss/1210/20191210024504630.jpg"
+    personalRating = 10.0
+    note           = "有种说不上来的感觉"
     url            = "https://movie.douban.com/subject/1292001/"
     posterSource   = "https://fun.youth.cn/gnzx/201912/t20191210_12139431.htm"
 
@@ -112,6 +128,8 @@ weight      = 1
     director       = "Denis Villeneuve"
     duration       = "164 分钟"
     cover          = "https://n.sinaimg.cn/ent/transform/20171013/v57o-fymvuys8781541.jpg"
+    personalRating = 10.0
+    note           = "合成人黎明！"
     url            = "https://movie.douban.com/subject/10512661/"
     posterSource   = "https://ent.sina.com.cn/m/f/2017-10-13/doc-ifymviyp0784290.shtml"
 
