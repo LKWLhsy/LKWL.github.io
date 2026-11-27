@@ -1,5 +1,5 @@
-title       = "个人 Top 10 电影"
-description = "对我影响最大或最喜欢的十部电影。"
+title       = "个人影视 Top 10"
+description = "对我影响最大或最喜欢的十部电影与剧集。"
 type        = "ranking"
 weight      = 1
 
@@ -16,4 +16,102 @@ weight      = 1
     note            = "唯有爱与引力可以穿越时空"
     posterSource    = "https://public-website-assets.paramountpictures.com/paramount2025/s3fs-public/styles/poster_medium/public/intersteller_en_dvd_800x1200.jpg?itok=YxrRaJN2"
 
+[[items]]
+    rank           = 2
+    title          = "地心引力"
+    originalTitle  = "Gravity"
+    year           = 2013
+    director       = "Alfonso Cuarón"
+    duration       = "91 分钟"
+    cover          = "https://img.cztv.com/external_res/cnbluecloud/img/20241015/cms_1728967718_1H36pksfKH.png"
+    url            = "https://movie.douban.com/subject/3793783/"
+    posterSource   = "https://www.cztv.com/newsDetail/700603"
+
+[[items]]
+    rank           = 3
+    title          = "超脱"
+    originalTitle  = "Detachment"
+    year           = 2011
+    director       = "Tony Kaye"
+    duration       = "98 分钟"
+    cover          = "https://image.tmdb.org/t/p/original/viG8S32PFuA4HVcPZmZ7coSbunA.jpg"
+    url            = "https://movie.douban.com/subject/5322596/"
+    posterSource   = "https://www.themoviedb.org/movie/74308-detachment/images/posters?language=zh-CN"
+
+[[items]]
+    rank           = 4
+    title          = "天才 第一季"
+    originalTitle  = "Genius Season 1"
+    year           = 2017
+    director       = "Ron Howard 等"
+    episodeCount   = 10
+    cover          = "https://artworks.thetvdb.com/banners/seasons/322399-1.jpg"
+    url            = "https://movie.douban.com/subject/26782706/"
+    posterSource   = "https://thetvdb.com/series/genius-2017/seasons/official/1"
+
+[[items]]
+    rank           = 5
+    title          = "超感猎杀 第二季"
+    originalTitle  = "Sense8 Season 2"
+    year           = 2017
+    director       = "Lana Wachowski 等"
+    episodeCount   = 12
+    cover          = "https://artworks.thetvdb.com/banners/seasons/268156-2-5.jpg"
+    url            = "https://movie.douban.com/subject/26588239/"
+    posterSource   = "https://thetvdb.com/series/sense8/seasons/official/2"
+
+[[items]]
+    rank           = 6
+    title          = "神秘博士 第四季"
+    originalTitle  = "Doctor Who Season 4"
+    year           = 2008
+    director       = "Graeme Harper 等"
+    episodeCount   = 13
+    cover          = "https://image.tmdb.org/t/p/original/nalapF2IdGXtaHkp0bXcKa8i1mj.jpg"
+    url            = "https://movie.douban.com/subject/3627919/"
+    posterSource   = "https://www.themoviedb.org/tv/57243-doctor-who/season/4/images/posters"
+
+[[items]]
+    rank           = 7
+    title          = "死亡诗社"
+    originalTitle  = "Dead Poets Society"
+    year           = 1989
+    director       = "Peter Weir"
+    duration       = "128 分钟"
+    cover          = "https://www.posterpalace.com/cdn/shop/products/dead-poets-society-us-one-sheet-1989-original-release-posterpalacecom-962776.jpg?v=1671387718"
+    url            = "https://movie.douban.com/subject/1291548/"
+    posterSource   = "https://www.posterpalace.com/products/dead-poets-society"
+
+[[items]]
+    rank           = 8
+    title          = "奥本海默"
+    originalTitle  = "Oppenheimer"
+    year           = 2023
+    director       = "Christopher Nolan"
+    duration       = "180 分钟"
+    cover          = "https://images.squarespace-cdn.com/content/v1/5c75dfa97d0c9166551f52b1/5f4d84f9-48f3-4b2a-a75a-34736ca26ffb/oppenheimer%2Bposter.jpg"
+    url            = "https://movie.douban.com/subject/35593344/"
+    posterSource   = "https://www.paramountabilene.com/event-calendar/2024-special-event-film/oppenheimer"
+
+[[items]]
+    rank           = 9
+    title          = "海上钢琴师"
+    originalTitle  = "La leggenda del pianista sull'oceano"
+    year           = 1998
+    director       = "Giuseppe Tornatore"
+    duration       = "165 分钟"
+    cover          = "https://image11.m1905.cn/uploadfile/2019/ss/1210/20191210024504630.jpg"
+    url            = "https://movie.douban.com/subject/1292001/"
+    posterSource   = "https://fun.youth.cn/gnzx/201912/t20191210_12139431.htm"
+
+[[items]]
+    rank           = 10
+    title          = "银翼杀手2049"
+    originalTitle  = "Blade Runner 2049"
+    year           = 2017
+    director       = "Denis Villeneuve"
+    duration       = "164 分钟"
+    cover          = "https://n.sinaimg.cn/ent/transform/20171013/v57o-fymvuys8781541.jpg"
+    url            = "https://movie.douban.com/subject/10512661/"
+    posterSource   = "https://ent.sina.com.cn/m/f/2017-10-13/doc-ifymviyp0784290.shtml"
 

@@ -31,14 +31,22 @@
             <div class="media-grid">
                 {{ range sort $ranking.items "rank" "asc" }}
                     {{- $item := . -}}
-                    {{- $poster := resources.Get .cover -}}
+                    {{- $posterURL := "" -}}
+                    {{- with .cover -}}
+                        {{- if strings.HasPrefix . "https://" -}}
+                            {{- $posterURL = . -}}
+                        {{- else -}}
+                            {{- with resources.Get . -}}
+                                {{- $posterURL = (.Fill "520x780 webp q82").RelPermalink -}}
+                            {{- end -}}
+                        {{- end -}}
+                    {{- end -}}
                     <article class="media-card">
                         <span class="ranking-badge" aria-label="排名第 {{ .rank }}">#{{ .rank }}</span>
                         <div class="media-poster">
                             {{ if .url }}<a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ end }}
-                                {{ with $poster }}
-                                    {{- $preview := .Fill "520x780 webp q82" -}}
-                                    <img src="{{ $preview.RelPermalink }}" width="{{ $preview.Width }}" height="{{ $preview.Height }}" loading="lazy" alt="{{ $item.title }}海报">
+                                {{ with $posterURL }}
+                                    <img src="{{ . }}" width="520" height="780" loading="lazy" referrerpolicy="no-referrer" alt="{{ $item.title }}海报">
                                 {{ else }}
                                     <div class="media-poster-placeholder">{{ substr $item.title 0 1 }}</div>
                                 {{ end }}
@@ -55,6 +63,7 @@
                             <dl class="media-meta">
                                 {{ with .director }}<div><dt>导演</dt><dd>{{ . }}</dd></div>{{ end }}
                                 {{ with .duration }}<div><dt>片长</dt><dd>{{ . }}</dd></div>{{ end }}
+                                {{ with .episodeCount }}<div><dt>集数</dt><dd>{{ . }} 集</dd></div>{{ end }}
                                 {{ with .personalRating }}<div><dt>个人评分</dt><dd>★ {{ printf "%.1f" (float .) }}</dd></div>{{ end }}
                                 {{ with .status }}<div><dt>状态</dt><dd>{{ . }}</dd></div>{{ end }}
                             </dl>
